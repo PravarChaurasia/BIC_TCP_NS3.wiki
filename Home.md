@@ -38,6 +38,11 @@ Date: **11th May 2020** to **19th May 2020**:
 * Changed --delAckCount Parameter in the command to 2 from 1.
 * Generated Graph (Cwnd_delAckCount=2)
 
+Date: **20th May 2020** to **31st May 2020**:
+
+* After consulting faculty came to know that there is timeout problem
+* Tried to solve timeout problem by updating tcp-socket-base.cc file line no 1912
+* updated gnuplot file to generate graph for 30 time units. Generated Graphs for stopTime=30. Result can be seen in file CwndA_stopTime=30.png
 
 
  
